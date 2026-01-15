@@ -1,0 +1,9 @@
+# Archivos de compilación de Rust
+/target
+
+# Archivos temporales
+**/*.rs.bk
+**/*.log
+
+# Archivos del sistema
+.DS_Store
